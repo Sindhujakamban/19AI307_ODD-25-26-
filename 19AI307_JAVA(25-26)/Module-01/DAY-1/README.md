@@ -74,9 +74,7 @@ public class ArithmeticOperations {
 <img width="1252" height="354" alt="image" src="https://github.com/user-attachments/assets/1a523e83-de06-40eb-a92d-bb83f3db1025" />
 
 
-RESULT:
+#### RESULT:
 Therefore the program has been executed successfully.
 
 
-
-## RESULT:
